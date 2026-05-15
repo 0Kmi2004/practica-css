@@ -1,22 +1,38 @@
 .contenedor {
-  width: 600px;
+  border: 2px solid #333;
+  padding: 10px;
   font-family: Arial, sans-serif;
-  line-height: 1.6;
 }
 
-.imagen-flotante {
-  float: left;
-  width: 180px;
-  margin: 0 15px 10px 0; /* espacio entre imagen y texto */
-  border-radius: 8px;
+.caja {
+  background-color: #3498db;
+  color: white;
+  padding: 10px;
+  margin: 5px;
 }
 
-/* Estilo del primer carácter */
-.contenedor p::first-letter {
-  font-size: 3rem;
-  font-weight: bold;
-  color: #2c3e50;
-  float: left;
-  line-height: 1;
-  margin-right: 8px;
+/* 1️⃣ INLINE */
+.inline {
+  display: inline;
+  width: 150px;   /* no respeta width */
+  height: 60px;   /* no respeta height */
+}
+
+/* 2️⃣ BLOCK */
+.block {
+  display: block;
+  width: 150px;
+  height: 60px;
+}
+
+/* 3️⃣ INLINE-BLOCK */
+.inline-block {
+  display: inline-block;
+  width: 150px;
+  height: 60px;
+}
+
+/* 4️⃣ NONE */
+.none {
+  display: none;
 }
