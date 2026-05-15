@@ -1,38 +1,27 @@
-.contenedor {
-  border: 2px solid #333;
-  padding: 10px;
-  font-family: Arial, sans-serif;
-}
-
-.caja {
+.btn-icono {
+  position: relative;
+  padding: 12px 20px 12px 45px;
+  font-size: 16px;
+  border: none;
+  border-radius: 6px;
   background-color: #3498db;
   color: white;
-  padding: 10px;
-  margin: 5px;
+  cursor: pointer;
+  transition: background-color 0.3s ease, transform 0.2s ease;
 }
 
-/* 1️⃣ INLINE */
-.inline {
-  display: inline;
-  width: 150px;   /* no respeta width */
-  height: 60px;   /* no respeta height */
+/* Ícono insertado */
+.btn-icono::before {
+  content: "⬇"; /* puede ser emoji o carácter unicode */
+  position: absolute;
+  left: 15px;
+  top: 50%;
+  transform: translateY(-50%);
+  font-size: 18px;
 }
 
-/* 2️⃣ BLOCK */
-.block {
-  display: block;
-  width: 150px;
-  height: 60px;
-}
-
-/* 3️⃣ INLINE-BLOCK */
-.inline-block {
-  display: inline-block;
-  width: 150px;
-  height: 60px;
-}
-
-/* 4️⃣ NONE */
-.none {
-  display: none;
+/* Hover */
+.btn-icono:hover {
+  background-color: #217dbb;
+  transform: scale(1.05);
 }
