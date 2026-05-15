@@ -1,10 +1,22 @@
-.fondo-combinado {
-  width: 400px;
-  height: 250px;
+.contenedor {
+  width: 600px;
+  font-family: Arial, sans-serif;
+  line-height: 1.6;
+}
 
-  background-color: #2c3e50;             /* Color sólido */
-  background-image: url("avatar.png");   /* Imagen */
-  background-repeat: no-repeat;          /* Sin repetición */
-  background-position: center;           /* Centrada */
-  background-size: contain;              /* Ajuste proporcional */
+.imagen-flotante {
+  float: left;
+  width: 180px;
+  margin: 0 15px 10px 0; /* espacio entre imagen y texto */
+  border-radius: 8px;
+}
+
+/* Estilo del primer carácter */
+.contenedor p::first-letter {
+  font-size: 3rem;
+  font-weight: bold;
+  color: #2c3e50;
+  float: left;
+  line-height: 1;
+  margin-right: 8px;
 }
